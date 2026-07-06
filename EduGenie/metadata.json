@@ -1,0 +1,6 @@
+{
+  "name": "EduGenie",
+  "description": "Lightweight AI-powered educational assistant for Q&A, concept explanation, quiz generation, summarization, and personalized learning roadmaps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
